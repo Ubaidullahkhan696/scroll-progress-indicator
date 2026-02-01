@@ -1,0 +1,73 @@
+Scroll Progress Indicator
+
+The Scroll Progress Indicator is a simple web project built using HTML, CSS, and JavaScript that visually displays the user’s scroll progress on a webpage through a dynamic progress bar.
+
+
+#-----------------------------------------------------------------
+
+✨ Features
+
+Real-time scroll progress tracking
+
+Smooth width update based on scroll position
+
+Minimal and clean UI
+
+Beginner-friendly JavaScript logic
+
+
+#-----------------------------------------------------------------
+
+🛠️ Technologies Used
+
+HTML5 – Page structure
+
+CSS3 – Styling and layout
+
+JavaScript (Vanilla) – Scroll event handling and calculations
+
+
+#-----------------------------------------------------------------
+
+🚀 How It Works
+
+JavaScript listens to the window scroll event
+
+Scroll position is calculated as a percentage
+
+The progress bar width updates dynamically based on scroll distance
+
+Formula used:
+(scrollY / (documentHeight - windowHeight)) × 100
+
+
+#-----------------------------------------------------------------
+
+📂 Project Structure
+├── index.html
+├── index.css
+├── index.js
+
+
+#-----------------------------------------------------------------
+
+▶️ Usage
+
+Clone or download the repository
+
+Open index.html in any modern browser
+
+Scroll the page to see the progress bar update
+
+
+#-----------------------------------------------------------------
+
+📌 Use Cases
+
+Learning scroll-based events
+
+Progress indicators for long pages
+
+UI/UX enhancement projects
+
+Beginner JavaScript practice
